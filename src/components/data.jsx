@@ -1,0 +1,6 @@
+ <div className='whole'>
+      {/* < Card img="https://plus.unsplash.com/premium_photo-1688350808212-4e6908a03925?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1169" nam="Madhuri Sharma" role="Web designer" pro="07" fol="45" foll="77"/>
+      < Card img="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" nam="Rohit Samant" role="UI/UX" pro="22" fol="83" foll="101"/>
+      < Card img="https://plus.unsplash.com/premium_photo-1689539137236-b68e436248de?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1171" nam="Raghav Pandey" role="Data Analyst" pro="10" fol="55" foll="45"/>
+      < Card img="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" nam="Radhika Yadav" role="Data Engineer" pro="5" fol="70" foll="50"/> */}
+    </div>
